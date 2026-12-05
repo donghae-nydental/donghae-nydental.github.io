@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=2026-12-05b">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -100,20 +100,42 @@
           </a>
           <a class="btn btn-ghost" href="#location">오시는 길</a>
         </div>
-        <dl class="hero-facts">
-          <div>
-            <dt>월·화·수요일</dt>
-            <dd>20:00까지 야간진료</dd>
-          </div>
-          <div>
-            <dt>목요일</dt>
-            <dd>09:00 ~ 17:00</dd>
-          </div>
-          <div>
-            <dt>휴진</dt>
-            <dd>금·토·일·공휴일</dd>
-          </div>
-        </dl>
+        <div class="hero-hours">
+          <p class="hero-hours-label">진료시간</p>
+          <dl class="hh">
+            <div class="hh-row">
+              <dt>월요일</dt>
+              <dd class="hh-main">
+                <span class="hh-time">12:00 – 20:00</span>
+                <span class="hh-sub">휴게 17:30 – 18:00</span>
+              </dd>
+              <dd class="hh-tag"><span class="tag">야간진료</span></dd>
+            </div>
+            <div class="hh-row">
+              <dt>화·수요일</dt>
+              <dd class="hh-main">
+                <span class="hh-time">09:00 – 20:00</span>
+                <span class="hh-sub">점심 13:00 – 14:00</span>
+              </dd>
+              <dd class="hh-tag"><span class="tag">야간진료</span></dd>
+            </div>
+            <div class="hh-row">
+              <dt>목요일</dt>
+              <dd class="hh-main">
+                <span class="hh-time">09:00 – 17:00</span>
+                <span class="hh-sub">점심 13:00 – 14:00</span>
+              </dd>
+              <dd class="hh-tag"></dd>
+            </div>
+            <div class="hh-row hh-row-closed">
+              <dt>휴진</dt>
+              <dd class="hh-main">
+                <span class="hh-time hh-time-closed">금·토·일요일 · 공휴일</span>
+              </dd>
+              <dd class="hh-tag"></dd>
+            </div>
+          </dl>
+        </div>
       </div>
 
       <figure class="hero-figure">
@@ -421,18 +443,20 @@
       </div>
 
       <div class="hours-grid">
+        <div class="hours-table-wrap">
         <table class="hours-table" id="hoursTable">
           <caption class="sr-only">요일별 진료시간</caption>
           <tbody>
-            <tr data-day="1"><th scope="row">월요일</th><td>12:00 – 20:00<span class="break-note">휴게 17:30 – 18:00</span></td><td class="tag-cell"><span class="tag">야간진료</span></td></tr>
-            <tr data-day="2"><th scope="row">화요일</th><td>09:00 – 20:00<span class="break-note">휴게 13:00 – 14:00</span></td><td class="tag-cell"><span class="tag">야간진료</span></td></tr>
-            <tr data-day="3"><th scope="row">수요일</th><td>09:00 – 20:00<span class="break-note">휴게 13:00 – 14:00</span></td><td class="tag-cell"><span class="tag">야간진료</span></td></tr>
-            <tr data-day="4"><th scope="row">목요일</th><td>09:00 – 17:00<span class="break-note">휴게 13:00 – 14:00</span></td><td class="tag-cell"></td></tr>
+            <tr data-day="1"><th scope="row">월요일</th><td class="hours-cell"><span class="hours-time">12:00 – 20:00</span><span class="break-note">휴게 17:30 – 18:00</span></td><td class="tag-cell"><span class="tag">야간진료</span></td></tr>
+            <tr data-day="2"><th scope="row">화요일</th><td class="hours-cell"><span class="hours-time">09:00 – 20:00</span><span class="break-note">점심 13:00 – 14:00</span></td><td class="tag-cell"><span class="tag">야간진료</span></td></tr>
+            <tr data-day="3"><th scope="row">수요일</th><td class="hours-cell"><span class="hours-time">09:00 – 20:00</span><span class="break-note">점심 13:00 – 14:00</span></td><td class="tag-cell"><span class="tag">야간진료</span></td></tr>
+            <tr data-day="4"><th scope="row">목요일</th><td class="hours-cell"><span class="hours-time">09:00 – 17:00</span><span class="break-note">점심 13:00 – 14:00</span></td><td class="tag-cell"></td></tr>
             <tr data-day="5"><th scope="row">금요일</th><td class="closed">휴진</td><td class="tag-cell"></td></tr>
             <tr data-day="6"><th scope="row">토요일</th><td class="closed">휴진</td><td class="tag-cell"></td></tr>
             <tr data-day="0"><th scope="row">일요일</th><td class="closed">휴진</td><td class="tag-cell"></td></tr>
           </tbody>
         </table>
+        </div>
 
         <div class="hours-side">
           <dl>
