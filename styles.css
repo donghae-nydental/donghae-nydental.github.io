@@ -1019,8 +1019,9 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-5.5px) rota
 
   .hero-hours { margin-top: 30px; max-width: none; }
   .hh-row { grid-template-columns: 72px minmax(0, 1fr) auto; gap: 2px 12px; }
+  .hh-main { display: block; }
   .hh-time { font-size: 15px; }
-  .hh-sub { font-size: 11.5px; }
+  .hh-sub { display: block; margin-top: 2px; font-size: 11.5px; }
 
   .lead { font-size: 19px; }
 
