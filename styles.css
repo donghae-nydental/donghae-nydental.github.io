@@ -382,9 +382,10 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
   align-items: center;
   justify-content: space-between;
   gap: 36px;
-  padding: 34px 0;
+  padding-block: 34px;
 }
 .price-banner-left { display: flex; align-items: center; gap: 22px; min-width: 0; }
+.price-banner-copy { min-width: 0; }
 .floor-badge {
   flex: none;
   padding: 7px 11px;
@@ -1223,8 +1224,9 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
   .hero-lead { margin-top: 26px; padding-top: 24px; }
   .hero-actions .btn { flex: 1 1 auto; }
 
-  .price-banner-inner { flex-direction: column; align-items: flex-start; gap: 18px; padding: 28px 0; }
+  .price-banner-inner { flex-direction: column; align-items: stretch; gap: 16px; padding-block: 26px; }
   .price-banner-left { gap: 14px; }
+  .price-banner-note { font-size: 11.5px; }
   .price-banner-amount { width: 100%; justify-content: space-between; }
 
   .strip-grid { grid-template-columns: repeat(2, 1fr); }
@@ -1260,6 +1262,7 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
 
   .fee-table-wrap { border-top-width: 1px; }
   .fee-table thead { display: none; }
+  .fee-table caption { display: block; width: 100%; height: auto; text-align: left; }
   .fee-table, .fee-table tbody, .fee-table tr, .fee-table th, .fee-table td { display: block; width: 100%; }
   .fee-table tr {
     padding: 20px 0 22px;
